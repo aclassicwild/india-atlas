@@ -1,0 +1,62 @@
+{
+  "checkedOn": "2026-12-06",
+  "scope": "India Atlas v0.1: bundled state and historical district exploration",
+  "automatedTests": {
+    "passed": 9,
+    "failed": 0,
+    "command": "node --test tests/*.test.mjs",
+    "covers": [
+      "join keys and counts for all eight datasets",
+      "source reference values and intentional exclusions",
+      "snapshot SHA-256 hashes",
+      "valid generalized polygons with maximum relative area change below 2.5 percent",
+      "missing values distinct from zero",
+      "equal and quantile colour scales including ties and constant data",
+      "crop years not pooled",
+      "published national benchmarks and time-use units",
+      "CSV escaping and metadata",
+      "monetary lakh units retained"
+    ]
+  },
+  "browser": {
+    "checkedOn": "2026-12-06",
+    "testedUrl": "http://127.0.0.1:4174/india-atlas/",
+    "http": 200,
+    "allEightDatasets": true,
+    "keyboardSelection": true,
+    "comparison": true,
+    "bookmarks": true,
+    "stateScope": true,
+    "missingVersusZero": true,
+    "cropYearsSeparated": true,
+    "quantilePalette": true,
+    "zoom": true,
+    "csvExport": true,
+    "sourceDialog": true,
+    "shareDialog": true,
+    "invalidLinksRecover": true,
+    "mobileOverflow": false,
+    "darkMode": true,
+    "pageErrors": [],
+    "failedRequests": [],
+    "mobileAllDatasetDefaults": true,
+    "mobileAllASIMetrics": true
+  },
+  "visualReview": {
+    "stateMap": true,
+    "RajasthanDistrictMap": true,
+    "mobile390px": true,
+    "darkMode": true
+  },
+  "build": {
+    "command": "node scripts/build.mjs",
+    "staticProjectSubpath": "/india-atlas/",
+    "externalRuntimeDependencies": 0
+  },
+  "limitations": [
+    "Only Chrome was exercised; Safari and Firefox were not tested.",
+    "District coverage is dataset-specific and historical; exact NFHS/crop territorial equivalence is not certified.",
+    "Current Ladakh reconstruction remains deferred.",
+    "No remote repository or production hosting was created."
+  ]
+}

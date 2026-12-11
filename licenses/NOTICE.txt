@@ -1,0 +1,17 @@
+DATA AND BOUNDARY REUSE — checked 6 December 2026
+
+This package contains selected normalized government aggregate datasets and separately licensed community boundaries. It is not a blanket licence for publisher websites or evidence PDFs. No government endorsement is implied. Preserve source, edition, attribution and modifications.
+
+MoSPI: NSO/MoSPI HCES 2023–24, PLFS 2025 LFPR (Women and Men in India 2025 tables 4.2/4.3), ASI 2023–24 Statement 7A, TUS 2024 Statements 5.1/7.1. Reuse of government-owned published aggregates under GSDD 2026 Category A with attribution. No microdata included. Policy: https://www.mospi.gov.in/CopyrightPolicy . Figures extracted and state identifiers added; no estimates manufactured.
+
+OGD: Ministry of Education / DSEL UDISE 2023–24; MoHFW/IIPS NFHS-5 provisional district factsheets; ORGI explicitly published district PCA resources; DES crop resource where included. GODL-India: https://smartcities.data.gov.in/government-open-data-license-india . Exact resource identifiers and URLs are in each data file. Transformations include numeric normalization, explicit nulls/flags, reviewed identity matching and documented aggregation. Source defects are retained in raw evidence and audits, not silently repaired.
+
+NFHS-5: 13 selected indicators only. Corrupt Mizoram row excluded; ambiguous percentages masked. Boundary: geoBoundaries/Pathways Data Pvt Ltd/LGD, 2021 reference, ODbL 1.0; documented dissolves; Haryana from Terrae/OpenStreetMap September 2026 under ODbL; Manipur/Mizoram historical parts from DataMeet under CC BY notices below. The combined derived boundary database is offered under ODbL 1.0; preserve component attribution and source notices. https://opendatacommons.org/licenses/odbl/1-0/ and https://www.openstreetmap.org/copyright . Approximate roster-compatible historical visualization, not certified survey polygons. Read nfhs5-join-audit.json for each component, transformation and source. No statistical redistribution across boundaries was performed.
+
+States and Census geometries: DataMeet community via geoBoundaries (states), DataMeet Community Maps (Census districts). CC BY 2.5 India declaration; retain repository CC BY 4.0 declaration for Census too. https://projects.datameet.org/maps/districts/ ; https://creativecommons.org/licenses/by/2.5/in/ ; https://creativecommons.org/licenses/by/4.0/ . See boundary-NOTICE.txt. Packaged copies remove JSON whitespace only; coordinates are unchanged from the selected source/derived layers. State effective geometry date is not certified.
+
+MGNREGA: GODL raw download retained outside package; 730 conflicting district keys prevent a reproducible national snapshot. Do not sum revisions or select max/last without source revision evidence.
+
+Not cleared/packaged: NFHS-6, UDISE 2024–25 report derivatives, ECI registered files, Census standalone national workbook. Their access or reuse qualifications remain in the inventory. Current Ladakh remains deferred.
+
+Keep these data and boundary licences separate from the app code licence. Preserve ODbL attribution and applicable share-alike obligations when publishing the derived database. Evidence HTML/PDF copies are research records, not app assets.

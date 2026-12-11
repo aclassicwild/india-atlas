@@ -1,0 +1,14 @@
+{
+  "name": "india-atlas",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A boundary-aware explorer for openly reusable Indian government data",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs --dir dist"
+  }
+}

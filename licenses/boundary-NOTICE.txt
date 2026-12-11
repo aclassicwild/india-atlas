@@ -1,0 +1,11 @@
+CORE INDIA MAP FILES — 5 December 2026
+
+These are community visualization layers, not an official legal boundary certification. Availability, current roster matching and positional accuracy are separate.
+
+India/states: DataMeet India community via geoBoundaries gbOpen IND ADM1, CC BY 2.5 India: https://creativecommons.org/licenses/by/2.5/in/ . Country is the union of 36 source features. Source metadata reference 2011 conflicts with modern state names; no exact effective geometry year claimed.
+Census 2011: DataMeet Community Maps https://projects.datameet.org/maps/districts/ declares CC BY 2.5 India; repository data README also declares CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Retain both notices and credit DataMeet. Source geometry has known displacement/vintage limitations. Removed the code-0 display area from statistical layer; repaired Cuddalore self-intersection with make_valid; see repair JSON. The code coverage check is not independent certification of all territories.
+Parliament 2024: DataMeet 2019 base CC BY-SA 2.5 India (https://creativecommons.org/licenses/by-sa/2.5/in/); Shijith P. K. additions Unlicense. https://github.com/shijithpk/2024_maps_supplement . Keep the composite under base share-alike terms, preserve both source notices. 543 seat features are separated from two code-999 display areas; no coordinate changes. Approximate georeferenced visualization; ECI boundary-position check outstanding.
+Haryana fallback: © OpenStreetMap contributors; Terrae, ODbL 1.0. https://www.openstreetmap.org/copyright . Existing 22-district geography in the Sep 2026 source; NOT current Hansi geography.
+Ladakh fallback: geoBoundaries, Pathways Data Pvt. Ltd., lgdirectory.gov.in, ODbL 1.0, https://opendatacommons.org/licenses/odbl/1-0/ . Existing two-district historical layer, 2021 reference; current reconstruction remains deferred.
+
+Every derivative must retain attribution, applicable licence notices, edition and modifications. Never count display-only areas as districts/seats. App source code licensing does not override these data terms.
